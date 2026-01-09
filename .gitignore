@@ -1,0 +1,31 @@
+# General
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+apps/api/.pytest_cache/
+apps/api/*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+apps/web/.next/
+apps/web/out/
+apps/web/build/
+
+# Database
+postgres_data/
+
+# Docker
+docker-compose.override.yml

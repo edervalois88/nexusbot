@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+langchain
+langchain-google-genai
+python-multipart
+pydantic-settings
+python-dotenv
+httpx
+alembic
+
